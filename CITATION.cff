@@ -6,8 +6,16 @@ authors:
   - family-names: "Diop"
     given-names: "Serigne Abdou Ahad Mbacke"
 version: "0.2"
+doi: "10.5281/zenodo.25109884"
 date-released: "2026-12-11"
 license: GPL-3.0-only
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25109884"
+    description: "DOI de todas as versões (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25109885"
+    description: "DOI da versão 0.2"
 repository-code: "https://github.com/lahadiop55-spec/observa-brs"
 url: "https://project-4802bd60-1920-4325-9f8.projects.earthengine.app/view/observa-brs"
 abstract: >-
