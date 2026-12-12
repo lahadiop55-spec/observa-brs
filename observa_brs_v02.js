@@ -2,7 +2,8 @@
 // OBSERVA-BRS – Observatório da Água e da Vegetação da Bacia do Rio Senegal
 // versão 0.2 (GEE App) – Precipitação (CHIRPS), Vegetação (NDVI MOD13A3) e
 // Armazenamento de água terrestre (TWSa GRACE/GRACE-FO)
-// Autor: Serigne Abdou Ahad Mbacke Diop – github.com/lahadiop55-spec/My-scripts
+// Autor: Serigne Abdou Ahad Mbacke Diop – github.com/lahadiop55-spec/observa-brs
+// DOI: 10.5281/zenodo.25109884
 // =====================================================================
 
 // ---------------------------------------------------------------------
@@ -165,9 +166,9 @@ var nota = ui.Label(
   {fontSize: '11px', color: '777777', margin: '8px'});
 var creditos = ui.Label(
   'Dados: NASA JPL GRACE/GRACE-FO Mascon CRI RL06.3Mv04; MODIS MOD13A3 v6.1; CHIRPS 2.0. ' +
-  'Desenvolvido por Serigne Abdou Ahad Mbacke Diop – código: github.com/lahadiop55-spec/My-scripts',
+  'Desenvolvido por Serigne Abdou Ahad Mbacke Diop – DOI 10.5281/zenodo.25109884 – código: github.com/lahadiop55-spec/observa-brs',
   {fontSize: '11px', color: '777777', margin: '0 8px 8px 8px'});
-creditos.setUrl('https://github.com/lahadiop55-spec/My-scripts');   // créditos com link para o GitHub
+creditos.setUrl('https://github.com/lahadiop55-spec/observa-brs');   // créditos com link para o GitHub
 
 var btnSobre = ui.Button({
   label: 'Sobre os dados e a metodologia',
@@ -261,11 +262,13 @@ var painelSobre = ui.Panel({widgets: [
 
   secao('6. Como citar'),
   par('DIOP, Serigne Abdou Ahad Mbacke. OBSERVA-BRS: Observatório da Água e da Vegetação da Bacia do Rio ' +
-      'Senegal. Versão 0.2. Google Earth Engine App, 2026.'),
+      'Senegal. Versão 0.2. Google Earth Engine App, 2026. DOI: 10.5281/zenodo.25109884.'),
   par('Desenvolvido no âmbito da dissertação "Monitoramento da (In)Evolução do Sahel na Bacia do Rio Senegal: ' +
       'Interações entre Armazenamento Hídrico e Dinâmica da Vegetação".'),
-  ui.Label('Código-fonte: github.com/lahadiop55-spec/My-scripts',
-    {fontSize: '12px', margin: '2px 8px 12px 8px'}, 'https://github.com/lahadiop55-spec/My-scripts')
+  ui.Label('DOI: 10.5281/zenodo.25109884',
+    {fontSize: '12px', margin: '2px 8px 2px 8px'}, 'https://doi.org/10.5281/zenodo.25109884'),
+  ui.Label('Código-fonte: github.com/lahadiop55-spec/observa-brs',
+    {fontSize: '12px', margin: '2px 8px 12px 8px'}, 'https://github.com/lahadiop55-spec/observa-brs')
 ]});
 
 var painel = ui.Panel({style: {width: '420px'}});
