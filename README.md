@@ -1,5 +1,7 @@
 # OBSERVA-BRS – Observatório da Água e da Vegetação da Bacia do Rio Senegal
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25109884.svg)](https://doi.org/10.5281/zenodo.25109884)
+
 Aplicativo do Google Earth Engine para acompanhar, mês a mês, a **precipitação** (CHIRPS), a **vegetação** (NDVI MODIS) e o **armazenamento de água terrestre** (TWSa GRACE/GRACE-FO) na Bacia do Rio Senegal (≈ 415 mil km²; Guiné, Mali, Mauritânia e Senegal), de 2003 até o último mês disponível.
 
 **Acesse o app:** https://project-4802bd60-1920-4325-9f8.projects.earthengine.app/view/observa-brs
@@ -49,7 +51,9 @@ As unidades HydroBASINS nível 6 (Lehner e Grill, 2013) são agrupadas pela topo
 
 ## Como citar
 
-DIOP, Serigne Abdou Ahad Mbacke. **OBSERVA-BRS: Observatório da Água e da Vegetação da Bacia do Rio Senegal**. Versão 0.2. Google Earth Engine App, 2026. Disponível em: https://github.com/lahadiop55-spec/observa-brs.
+DIOP, Serigne Abdou Ahad Mbacke. **OBSERVA-BRS: Observatório da Água e da Vegetação da Bacia do Rio Senegal**. Versão 0.2. Google Earth Engine App, 2026. DOI: https://doi.org/10.5281/zenodo.25109884. Disponível em: https://github.com/lahadiop55-spec/observa-brs.
+
+O DOI acima vale para todas as versões e aponta sempre para a mais recente; cada versão tem também seu DOI próprio no Zenodo (v0.2: 10.5281/zenodo.25109885).
 
 Desenvolvido no âmbito da dissertação "Monitoramento da (In)Evolução do Sahel na Bacia do Rio Senegal: Interações entre Armazenamento Hídrico e Dinâmica da Vegetação".
 
