@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se usar este software, cite-o como abaixo."
+title: "OBSERVA-BRS: Observatório da Água e da Vegetação da Bacia do Rio Senegal"
+type: software
+authors:
+  - family-names: "Diop"
+    given-names: "Serigne Abdou Ahad Mbacke"
+version: "0.2"
+date-released: "2026-12-11"
+license: GPL-3.0-only
+repository-code: "https://github.com/lahadiop55-spec/observa-brs"
+url: "https://project-4802bd60-1920-4325-9f8.projects.earthengine.app/view/observa-brs"
+abstract: >-
+  Google Earth Engine app to monitor monthly rainfall (CHIRPS 2.0), vegetation
+  (MODIS MOD13A3 NDVI) and terrestrial water storage anomalies (GRACE/GRACE-FO
+  JPL Mascon CRI) in the Senegal River Basin and its main sub-basins, from 2003 onwards.
+keywords:
+  - Google Earth Engine
+  - GRACE
+  - TWSa
+  - NDVI
+  - CHIRPS
+  - Sahel
+  - Senegal River Basin
